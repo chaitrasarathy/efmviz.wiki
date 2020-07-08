@@ -19,7 +19,7 @@ This page contains information regarding the workshop "Beginner’s guide to met
 
 # Pre-requisites
 
-Please note that installing the tools listed above is **NOT a requirement** to attend the workshop. All the materials will be available after the workshop which you can follow at your own pace.
+Please note that installing the tools listed below is **NOT a requirement** to attend the workshop. All the materials will be available after the workshop which you can follow at your own pace.
 
 If you wish to follow along during the workshop, it is important that the following are installed and working before the workshop:
 - MATLAB 
