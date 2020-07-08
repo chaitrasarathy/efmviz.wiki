@@ -1,0 +1,1 @@
+Information regarding the workshop "Workshop 1: Beginner’s guide to metabolic networks: From modelling to visualization"
