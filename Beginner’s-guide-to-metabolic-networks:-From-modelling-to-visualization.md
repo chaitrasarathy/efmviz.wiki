@@ -1,11 +1,11 @@
 This page contains information regarding the workshop "Beginner’s guide to metabolic networks: From modelling to visualisation"
 
 # Outline
-* General Information
-* Introduction
-* Pre-requisites
-* Hands-on session
-* Additional information
+* [General Information](#General-Information)
+* [Introduction](#Introduction)
+* [Pre-requisites](#Pre-requisites)
+* [Hands-on session](#Hands-on-session)
+* [Additional information](#Additional-information)
 
 # General Information
 - Part of [MaCSBio Science Days 2020](https://www.maastrichtuniversity.nl/chaitra.sarathy), Thursday 9 July 2020 
