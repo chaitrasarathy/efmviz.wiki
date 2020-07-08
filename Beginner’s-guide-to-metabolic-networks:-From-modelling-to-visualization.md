@@ -17,7 +17,7 @@ This page contains information regarding the workshop "Beginner’s guide to met
 # Introduction
 - Links to slides and video recording of the workshop will be available here after the workshop
 
-# Pre-requisites & Installation instructions
+# Pre-requisites
 
 Please note that installing the tools listed above is **NOT a requirement** to attend the workshop. All the materials will be available after the workshop which you can follow at your own pace.
 
