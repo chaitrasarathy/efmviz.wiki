@@ -29,6 +29,7 @@ If you wish to follow along during the workshop, it is important that the follow
 - Clone the repository for [EFMviz](https://github.com/macsbio/efmviz)
 
 # Hands-on session
-
+- Links to slides and video recording of the workshop will be available here after the workshop
 
 # Additional information
+will be updated after the workshop
